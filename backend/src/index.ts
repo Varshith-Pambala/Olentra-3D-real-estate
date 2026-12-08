@@ -33,7 +33,7 @@ export function buildApp(options: BookingRouteOptions = {}) {
       })
     )
     .get("/", () => ({
-      service: "Aurelia Residences API",
+      service: "Olentra 3D Real Estate API",
       status: "ok",
     }))
     .get("/health", () => {
@@ -51,5 +51,5 @@ if (import.meta.main) {
   const port = Number(process.env.PORT || 4000);
   const app = buildApp();
   app.listen(port);
-  console.log(`Aurelia Residences API listening on http://localhost:${port}`);
+  console.log(`Olentra 3D Real Estate API listening on http://localhost:${port}`);
 }

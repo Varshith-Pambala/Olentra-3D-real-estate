@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import type { ThreeEvent } from "@react-three/fiber";
 import type { LightingMode } from "@/types";
 
-interface AureliaTowersProps {
+interface OlentraTowersProps {
   selectedFloor: number;
   onSelectFloor: (level: number) => void;
   lightingMode: LightingMode;
@@ -199,11 +199,11 @@ function LandscapeTree({
   );
 }
 
-export function AureliaTowers({
+export function OlentraTowers({
   selectedFloor,
   onSelectFloor,
   lightingMode,
-}: AureliaTowersProps) {
+}: OlentraTowersProps) {
   const [hoveredFloor, setHoveredFloor] = useState<number | null>(null);
 
   const levels = useMemo(

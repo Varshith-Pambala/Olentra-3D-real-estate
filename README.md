@@ -1,6 +1,6 @@
-# AURELIA RESIDENCES — Interactive 3D Luxury Real Estate Platform
+# OLENTRA 3D REAL ESTATE — Interactive Property Experience
 
-**Tagline:** *Elevated Living. Beautifully Imagined.*
+**Tagline:** *Explore Every Floor. Experience Every Detail.*
 
 An interactive 3D pre-construction luxury residential property showcase built for the **Olentra Technologies Software Engineer Intern** technical assignment.
 
@@ -8,7 +8,7 @@ An interactive 3D pre-construction luxury residential property showcase built fo
 
 ## 1. Project Overview
 
-**Aurelia Residences** is a full-stack luxury residential development website that enables prospective buyers to explore twin 15-story architectural towers in real-time 3D, select and highlight individual floors, inspect interactive floor plates, examine detailed SVG apartment floor plans, step inside two genuine 360-degree panoramic room tours, and submit private property viewing requests delivered via real SMTP email.
+**Olentra 3D Real Estate** is a full-stack luxury residential development website that enables prospective buyers to explore twin 15-story architectural towers in real-time 3D, select and highlight individual floors, inspect interactive floor plates, examine detailed SVG apartment floor plans, step inside two genuine 360-degree panoramic room tours, and submit private property viewing requests delivered via real SMTP email.
 
 ## 2. Project Objectives
 
@@ -20,7 +20,7 @@ An interactive 3D pre-construction luxury residential property showcase built fo
 
 ## 3. Feature List
 
-1. **Full-Screen Interactive 3D Hero (`AureliaTowers`)**
+1. **Full-Screen Interactive 3D Hero (`OlentraTowers`)**
    - Twin 15-story residential towers (`West Tower` and `East Tower`), arrival podium, cantilevered balconies, glass glazing, landscaped plaza, reflecting pool, driveway, garden paths, and perimeter trees.
    - Smooth orbit, rotation, zoom, touch controls, WebGL fallback, loading overlay, and **Day / Sunset / Night** lighting switcher.
 2. **Interactive Floor Picker (`Level 01` – `Level 15`)**
@@ -77,7 +77,7 @@ olentra-3d-real-estate/
 │   │   └── page.tsx
 │   ├── components/
 │   │   ├── 3d/
-│   │   │   ├── AureliaTowers.tsx
+│   │   │   ├── OlentraTowers.tsx
 │   │   │   ├── CameraRig.tsx
 │   │   │   └── HeroScene.tsx
 │   │   ├── apartments/
@@ -276,7 +276,7 @@ Validates, sanitizes, rate-limits, and dispatches a property viewing inquiry via
   - Source: [Poly Haven — Glasshouse Interior](https://polyhaven.com/a/glasshouse_interior) (tonemapped equirectangular JPEG resized to 4096×2048 for web performance).
 - **Master Bedroom 360° Panorama**: `frontend/public/panoramas/master-bedroom.jpg`
   - Source: [Poly Haven — Relax Inn Seaview Suite](https://polyhaven.com/a/relax_inn_seaview_suite) (tonemapped equirectangular JPEG resized to 4096×2048 for web performance).
-- **3D Architectural Towers & SVG Floor Plans**: Original procedural Three.js geometry and architectural SVG layouts authored for Aurelia Residences.
+- **3D Architectural Towers & SVG Floor Plans**: Original procedural Three.js geometry and architectural SVG layouts authored for Olentra 3D Real Estate.
 
 ## 15. Asset Licenses
 

@@ -30,17 +30,17 @@ export function Navbar({ onNavigate }: NavbarProps) {
           type="button"
           onClick={() => handleLinkClick("hero")}
           className="group flex items-center gap-3 text-left focus:outline-none"
-          aria-label="Aurelia Residences Home"
+          aria-label="Olentra 3D Real Estate Home"
         >
           <span className="flex h-9 w-9 items-center justify-center border border-champagne/60 bg-charcoal-light font-serif text-lg tracking-widest text-champagne transition-colors group-hover:border-champagne group-hover:bg-champagne group-hover:text-charcoal">
-            A
+            O
           </span>
           <div>
             <span className="block font-serif text-base font-medium tracking-[0.22em] text-ivory sm:text-lg">
-              AURELIA
+              OLENTRA
             </span>
             <span className="block text-[10px] tracking-[0.34em] text-champagne uppercase">
-              Residences
+              3D Real Estate
             </span>
           </div>
         </button>

@@ -17,9 +17,9 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Aurelia Residences | Elevated Living. Beautifully Imagined.",
+  title: "Olentra 3D Real Estate | Explore Every Floor. Experience Every Detail.",
   description:
-    "Explore Aurelia Residences in interactive 3D. Select floors, inspect architectural apartment plans, tour 360° interiors, and schedule a private viewing.",
+    "Olentra 3D Real Estate — Interactive Property Experience. Explore our interactive 3D towers, select floors, inspect architectural apartment plans, tour 360° interiors, and schedule a private viewing.",
 };
 
 export default function RootLayout({

@@ -75,7 +75,7 @@ function buildAdminEmailHtml(booking: SanitizedBooking, referenceId: string): st
     <div style="font-family: Georgia, serif; background-color: #171A19; color: #F5F1E9; padding: 32px;">
       <div style="max-width: 620px; margin: 0 auto; border: 1px solid #C5A46D; background-color: #1E2220; padding: 32px;">
         <p style="letter-spacing: 0.22em; text-transform: uppercase; color: #C5A46D; font-size: 11px; margin: 0 0 8px;">
-          AURELIA RESIDENCES · PRIVATE VIEWING REQUEST
+          OLENTRA 3D REAL ESTATE · PRIVATE VIEWING REQUEST
         </p>
         <h1 style="font-weight: 400; font-size: 24px; margin: 0 0 24px; color: #F5F1E9;">
           New Property Viewing Inquiry
@@ -87,7 +87,7 @@ function buildAdminEmailHtml(booking: SanitizedBooking, referenceId: string): st
           </tr>
           <tr>
             <td style="padding: 10px 0; border-bottom: 1px solid rgba(197,164,109,0.2); color: #B8B6B0;">Project</td>
-            <td style="padding: 10px 0; border-bottom: 1px solid rgba(197,164,109,0.2);">Aurelia Residences</td>
+            <td style="padding: 10px 0; border-bottom: 1px solid rgba(197,164,109,0.2);">Olentra 3D Real Estate</td>
           </tr>
           <tr>
             <td style="padding: 10px 0; border-bottom: 1px solid rgba(197,164,109,0.2); color: #B8B6B0;">Residence Interest</td>
@@ -128,14 +128,14 @@ function buildVisitorConfirmationHtml(booking: SanitizedBooking, referenceId: st
     <div style="font-family: Georgia, serif; background-color: #F5F1E9; color: #171A19; padding: 32px;">
       <div style="max-width: 600px; margin: 0 auto; border: 1px solid #C5A46D; background-color: #FFFFFF; padding: 32px;">
         <p style="letter-spacing: 0.22em; text-transform: uppercase; color: #C5A46D; font-size: 11px; margin: 0 0 8px;">
-          AURELIA RESIDENCES
+          OLENTRA 3D REAL ESTATE
         </p>
         <h1 style="font-weight: 400; font-size: 24px; margin: 0 0 16px;">
           Your Private Viewing Request Is Received
         </h1>
         <p style="font-family: Arial, sans-serif; font-size: 14px; line-height: 1.6; color: #34483C;">
           Dear ${escapeHtml(booking.fullName)},<br/><br/>
-          Thank you for your interest in <strong>Aurelia Residences</strong>. Our private concierge team has received your viewing inquiry and will confirm your appointment shortly.
+          Thank you for your interest in <strong>Olentra 3D Real Estate</strong>. Our private concierge team has received your viewing inquiry and will confirm your appointment shortly.
         </p>
         <div style="margin: 24px 0; padding: 16px; background-color: #F5F1E9; font-family: Arial, sans-serif; font-size: 13px;">
           <div><strong>Reference:</strong> ${escapeHtml(referenceId)}</div>
@@ -143,7 +143,7 @@ function buildVisitorConfirmationHtml(booking: SanitizedBooking, referenceId: st
           <div style="margin-top: 6px;"><strong>Preferred Date:</strong> ${escapeHtml(booking.preferredDate)}</div>
         </div>
         <p style="font-family: Arial, sans-serif; font-size: 12px; color: #6B6A66; margin: 0;">
-          Elevated Living. Beautifully Imagined. · Aurelia Residences
+          Explore Every Floor. Experience Every Detail. · Olentra 3D Real Estate
         </p>
       </div>
     </div>
@@ -172,14 +172,14 @@ export async function sendBookingEmails(
 
   const subjectResidence = booking.apartmentCode ? ` (${booking.apartmentCode})` : "";
   const adminInfo = await transporter.sendMail({
-    from: `"Aurelia Residences Concierge" <${config.user}>`,
+    from: `"Olentra 3D Real Estate Concierge" <${config.user}>`,
     to: config.receiverEmail,
     replyTo: booking.email,
-    subject: `[Aurelia Residences] Viewing Request${subjectResidence} — ${booking.preferredDate}`,
+    subject: `[Olentra 3D Real Estate] Viewing Request${subjectResidence} — ${booking.preferredDate}`,
     text: [
-      "AURELIA RESIDENCES — NEW VIEWING REQUEST",
+      "OLENTRA 3D REAL ESTATE — NEW VIEWING REQUEST",
       `Reference: ${referenceId}`,
-      `Project: Aurelia Residences`,
+      `Project: Olentra 3D Real Estate`,
       `Residence: ${booking.apartmentCode ?? "General Inquiry"} ${booking.floorLabel ?? ""}`.trim(),
       `Name: ${booking.fullName}`,
       `Email: ${booking.email}`,
@@ -196,10 +196,10 @@ export async function sendBookingEmails(
   if (env.SEND_VISITOR_CONFIRMATION !== "false") {
     try {
       await transporter.sendMail({
-        from: `"Aurelia Residences" <${config.user}>`,
+        from: `"Olentra 3D Real Estate" <${config.user}>`,
         to: booking.email,
-        subject: "Aurelia Residences — Viewing Request Received",
-        text: `Dear ${booking.fullName},\n\nThank you for requesting a private viewing at Aurelia Residences on ${booking.preferredDate} (Ref: ${referenceId}). Our concierge team will contact you shortly.\n\nAurelia Residences`,
+        subject: "Olentra 3D Real Estate — Viewing Request Received",
+        text: `Dear ${booking.fullName},\n\nThank you for requesting a private viewing at Olentra 3D Real Estate on ${booking.preferredDate} (Ref: ${referenceId}). Our concierge team will contact you shortly.\n\nOlentra 3D Real Estate`,
         html: buildVisitorConfirmationHtml(booking, referenceId),
       });
       visitorConfirmationSent = true;

@@ -4,7 +4,7 @@ import { Suspense, useEffect, useState } from "react";
 import { Canvas } from "@react-three/fiber";
 import { Compass, Moon, Sun, Sunset } from "lucide-react";
 import type { FloorInfo, LightingMode } from "@/types";
-import { AureliaTowers } from "./AureliaTowers";
+import { OlentraTowers } from "./OlentraTowers";
 import { CameraRig } from "./CameraRig";
 import { FloorPicker } from "../floors/FloorPicker";
 
@@ -123,7 +123,7 @@ export function HeroScene({
             />
             <pointLight position={[0, 2.5, 6]} intensity={1.2} color="#E6C386" distance={18} />
             <Suspense fallback={null}>
-              <AureliaTowers
+              <OlentraTowers
                 selectedFloor={selectedFloor}
                 onSelectFloor={onSelectFloor}
                 lightingMode={lightingMode}
@@ -161,13 +161,13 @@ export function HeroScene({
       {!sceneReady && (
         <div className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-charcoal transition-opacity duration-500">
           <div className="flex h-12 w-12 items-center justify-center border border-champagne font-serif text-2xl text-champagne">
-            A
+            O
           </div>
           <p className="mt-4 font-serif text-xl tracking-[0.28em] text-ivory uppercase">
-            Aurelia Residences
+            Olentra 3D Real Estate
           </p>
           <p className="mt-2 text-xs tracking-[0.22em] text-stone uppercase">
-            Preparing 3D Architectural Model...
+            Preparing Interactive Property Experience...
           </p>
         </div>
       )}
@@ -179,17 +179,17 @@ export function HeroScene({
           <div className="pointer-events-auto inline-flex items-center gap-2 border border-champagne/35 bg-charcoal/75 px-3 py-1.5 backdrop-blur-sm">
             <span className="h-1.5 w-1.5 rounded-full bg-champagne" />
             <span className="text-[10px] font-medium tracking-[0.28em] text-champagne uppercase">
-              Pre-Construction Private Release
+              Interactive Property Experience
             </span>
           </div>
 
           <h1 className="mt-5 font-serif text-4xl leading-[1.04] font-normal tracking-[0.06em] text-ivory sm:text-6xl lg:text-[64px]">
-            AURELIA
-            <span className="block text-champagne">RESIDENCES</span>
+            OLENTRA
+            <span className="block text-champagne">3D REAL ESTATE</span>
           </h1>
 
           <p className="mt-3 font-serif text-xl tracking-wide text-ivory/90 italic sm:text-2xl">
-            Elevated Living. Beautifully Imagined.
+            Explore Every Floor. Experience Every Detail.
           </p>
 
           <p className="mt-4 max-w-md text-sm leading-relaxed text-stone sm:text-base">

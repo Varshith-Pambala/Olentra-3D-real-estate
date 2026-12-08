@@ -5,12 +5,12 @@ import { validateBookingInput } from "../src/schemas/booking";
 import { SlidingWindowRateLimiter } from "../src/utils/rateLimiter";
 
 const validEnv: Record<string, string> = {
-  FRONTEND_URL: "https://aurelia-residences.vercel.app",
+  FRONTEND_URL: "https://olentra-3d-real-estate.vercel.app",
   SMTP_HOST: "smtp.example.com",
   SMTP_PORT: "587",
-  SMTP_USER: "concierge@aurelia-residences.test",
+  SMTP_USER: "concierge@olentra-3d-real-estate.test",
   SMTP_PASS: "app-password-secret",
-  BOOKING_RECEIVER_EMAIL: "sales@aurelia-residences.test",
+  BOOKING_RECEIVER_EMAIL: "sales@olentra-3d-real-estate.test",
 };
 
 describe("Booking validation", () => {
@@ -83,7 +83,7 @@ describe("POST /api/bookings & CORS", () => {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          Origin: "https://aurelia-residences.vercel.app",
+          Origin: "https://olentra-3d-real-estate.vercel.app",
         },
         body: JSON.stringify({
           fullName: "Marcus Sterling",
@@ -100,14 +100,14 @@ describe("POST /api/bookings & CORS", () => {
     const payload = await response.json();
     expect(response.status).toBe(201);
     expect(payload.success).toBe(true);
-    expect(payload.referenceId).toMatch(/^AUR-/);
+    expect(payload.referenceId).toMatch(/^OLT-/);
     expect(response.headers.get("access-control-allow-origin")).toBe(
-      "https://aurelia-residences.vercel.app"
+      "https://olentra-3d-real-estate.vercel.app"
     );
 
     // Must never send admin email to a client-controlled receiver
     expect(sentMails.length).toBe(2);
-    expect(sentMails[0]?.to).toBe("sales@aurelia-residences.test");
+    expect(sentMails[0]?.to).toBe("sales@olentra-3d-real-estate.test");
     expect(sentMails[0]?.replyTo).toBe("marcus@example.com");
     expect(sentMails[1]?.to).toBe("marcus@example.com");
   });

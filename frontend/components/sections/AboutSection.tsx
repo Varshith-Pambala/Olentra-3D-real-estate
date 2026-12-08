@@ -44,7 +44,7 @@ export function AboutSection() {
           </div>
           <div className="lg:col-span-5">
             <p className="text-sm leading-relaxed text-charcoal/80 sm:text-base">
-              Aurelia Residences pairs timeless travertine proportions with contemporary
+              Olentra 3D Real Estate pairs timeless travertine proportions with contemporary
               structural glazing. With just four corner-oriented residences per level, privacy,
               natural daylight, and indoor-outdoor living define every floor plate.
             </p>

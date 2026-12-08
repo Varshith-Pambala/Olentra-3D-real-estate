@@ -54,7 +54,7 @@ export function createBookingsRoutes(options: BookingRouteOptions = {}) {
       };
     }
 
-    const referenceId = `AUR-${Date.now().toString(36).toUpperCase()}`;
+    const referenceId = `OLT-${Date.now().toString(36).toUpperCase()}`;
 
     try {
       const delivery = await sendBookingEmails(

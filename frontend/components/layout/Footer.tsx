@@ -10,14 +10,17 @@ export function Footer({ onNavigate }: FooterProps) {
       <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 px-4 sm:px-6 md:flex-row md:items-center lg:px-8">
         <div>
           <p className="font-serif text-xl tracking-[0.22em] text-ivory uppercase">
-            Aurelia Residences
+            Olentra 3D Real Estate
           </p>
           <p className="mt-1 text-xs tracking-[0.18em] text-champagne uppercase">
-            Elevated Living. Beautifully Imagined.
+            Explore Every Floor. Experience Every Detail.
           </p>
           <p className="mt-3 max-w-md text-xs leading-relaxed text-stone">
-            Pre-construction architectural showcase. All floor dimensions, layouts, and visual
-            renders are illustrative for private residential inquiry.
+            Olentra 3D Real Estate — Interactive Property Experience. All floor dimensions,
+            layouts, and visual renders are illustrative for private residential inquiry.
+          </p>
+          <p className="mt-3 text-[11px] text-stone/75">
+            © 2026 Olentra 3D Real Estate. All rights reserved.
           </p>
         </div>
 

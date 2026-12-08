@@ -150,8 +150,9 @@ export function BookingSection({
               Book a Private Viewing
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-charcoal/80 sm:text-base">
-              Arrange an architectural walkthrough with our senior residential advisor, review
-              custom pre-construction finish boards, and reserve your preferred residence.
+              Arrange an architectural walkthrough for Olentra 3D Real Estate with our senior
+              residential advisor, review custom pre-construction finish boards, and reserve your
+              preferred residence.
             </p>
 
             {/* Selected Residence Summary Card */}
@@ -171,7 +172,7 @@ export function BookingSection({
             <div className="mt-8 space-y-4 text-sm text-charcoal/80">
               <div className="flex items-center gap-3">
                 <MapPin className="h-4 w-4 text-champagne" />
-                <span>880 Aurelia Boulevard, Botanical District</span>
+                <span>880 Olentra Boulevard, Botanical District</span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="h-4 w-4 text-champagne" />
@@ -179,7 +180,7 @@ export function BookingSection({
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="h-4 w-4 text-champagne" />
-                <span>concierge@aurelia-residences.example</span>
+                <span>concierge@olentra-3d-real-estate.example</span>
               </div>
             </div>
           </div>
